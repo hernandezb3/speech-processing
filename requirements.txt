@@ -1,0 +1,4 @@
+# pyannotate.audio
+# nvidia NeMo
+
+# whisperX
